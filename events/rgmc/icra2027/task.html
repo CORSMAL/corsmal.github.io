@@ -106,7 +106,7 @@
                         In this task, a person hands an object to a robot, which
                         then delivers it to a designated area. The robot must
                         adapt its actions to an object whose properties may be
-                        unknown.
+                        unknown. A table is placed in front of the robot where the handover will happen.
                     </p>
                     <p>The task comprises three stages:</p>
                     <ol>
@@ -115,8 +115,8 @@
                             and moves the object towards the robot.
                         </li>
                         <li>
-                            <strong>Dynamic handover:</strong> The robot receives
-                            the object from the person.
+                            <strong>Handover:</strong> The robot safely and accurately receives the object from the person.
+
                         </li>
                         <li>
                             <strong>Robot manoeuvring:</strong> The robot moves
@@ -129,6 +129,56 @@
                             src="../icra2026/images/image14.png"
                             alt="Three stages: a person grasps a cup, hands it to a robot, and the robot delivers it.">
                     </figure>
+                </section>
+
+                <section class="event-section" aria-labelledby="object-heading">
+                    <h2 id="object-heading">Objects</h2>
+                    <p>
+                        The objects used in the handover task may vary in shape, size, and material.
+                    </p>
+                </section>
+
+                <section class="event-section" aria-labelledby="scene-heading">
+                    <h2 id="scene-heading">Scene complexity</h2>
+                    <p>
+                        Multiple objects and an obstacle can be present in the scene. 
+                        The presence of multiple objects challenges the system in recognising what object is relevant for the handover until grabbed by the person. 
+                        The obstacle is placed on the table in front of the robot to challenge the system in receiving the object in an unconventional way (e.g. straight motion). 
+                    </p>
+                    <figure>
+                        <img class="overview-image" style="max-width: 50%;"
+                            src="../shared/images/handover_obstacle.png"
+                            alt="A handover scene with an obstacle on the table in front of the robot.">
+                    </figure>
+                </section>
+
+                <section class="event-section" aria-labelledby="time-heading">
+                    <h2 id="time-heading">Time requirements</h2>
+                    <p>
+                        The task should be performed within a reasonable time that makes the handover as natural, fluid, and smooth as possible. 
+                        The system should be reactive enough so that the person does not end up staying in the same location area waiting for the robot to reach the object. 
+                        This situation would make the handover too assistive, thus reducing the task to a static grasping of the object. 
+                        The person should also avoid challenging the system, avoiding the robotic arm and moving away, e.g. abruptly (adversarial behaviour). 
+                        The only case where adversarial behaviour is allowed is under safety concerns by the person during the handover. 
+                        <!-- Time requirements are set for each scenario.  -->
+                    </p>
+                    <div class="videos-side-by-side">
+                        <div class="video-container">
+                            <h3>Assistive behaviour by the human</h3>
+                            <video controls controlsList="nodownload">
+                                <source src="../shared/resources/assistive_compressed.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        
+                        <div class="video-container">
+                            <h3>Adversarial behaviour by the human</h3>
+                            <video controls controlsList="nodownload">
+                                <source src="../shared/resources/adversarial_compressed.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
                 </section>
 
                 <section class="event-section" aria-labelledby="setup-heading">
